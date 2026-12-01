@@ -31,6 +31,8 @@ This project analyzes India's banking sector performance from 2004 to 2025 using
 * Largest Loan Segment
 ## 📊 Power BI Dashboard
 -<img width="1160" height="660" alt="Screenshot 2026-11-30 191428" src="https://github.com/user-attachments/assets/ed6f7908-f867-4839-925e-93258c279c77" />
+### DATA MODELLING 
+- <img width="1016" height="426" alt="---------------------" src="https://github.com/user-attachments/assets/c0ede073-e02d-4714-b03e-9526d207970a" />
 
 ## 📈 Key Insights
 ### Descriptive Analysis
