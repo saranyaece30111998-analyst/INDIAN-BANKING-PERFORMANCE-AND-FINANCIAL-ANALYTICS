@@ -3,12 +3,12 @@
 This project analyzes India's banking sector performance from 2004 to 2025 using Python and Power BI. The analysis focuses on deposits, credit, branch distribution, loan segments, and banking efficiency across states and regions of India.
 
 ## 🎯 Objectives
-Analyze banking performance across Indian states and regions.
-Compare deposits, credit, and branch distribution.
-Study agricultural, industrial, and personal loan patterns.
-Evaluate Credit-Deposit Ratio (CDR).
-Build an interactive Power BI dashboard.
-Generate actionable business insights.
+* Analyze banking performance across Indian states and regions.
+* Compare deposits, credit, and branch distribution.
+* Study agricultural, industrial, and personal loan patterns.
+* Evaluate Credit-Deposit Ratio (CDR).
+* Build an interactive Power BI dashboard.
+* Generate actionable business insights.
 ## 🛠 Tools & Technologies
 Python
 Pandas
