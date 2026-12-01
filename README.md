@@ -10,20 +10,11 @@ This project analyzes India's banking sector performance from 2004 to 2025 using
 * Build an interactive Power BI dashboard.
 * Generate actionable business insights.
 ## 🛠 Tools & Technologies
-Python
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Power BI
-DAX
-Power Query
+- <img width="1536" height="732" alt="Designer (3)" src="https://github.com/user-attachments/assets/1afffd6f-10c0-49e5-8e63-0b97be2bd13c" />
+
 ## 📂 Dataset Information
-Feature	Details
-Time Period	2004–2025
-Domain	Banking & Financial Analytics
-Coverage	All Indian States & Regions
-Data Type	Deposits, Credit, Branches, Loan Segments
+- <img width="1536" height="476" alt="Designer (2)" src="https://github.com/user-attachments/assets/3682b975-22de-4354-b875-ff001cb87590" />
+
 
 ## 🔄 Data Preprocessing
 Data validation and cleaning
