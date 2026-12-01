@@ -17,29 +17,20 @@ This project analyzes India's banking sector performance from 2004 to 2025 using
 
 
 ## 🔄 Data Preprocessing
-Data validation and cleaning
-Missing value treatment
-Data type correction
-Feature engineering
-Credit-Deposit Ratio calculation
-Deposit per Branch calculation
-Created Features
-Total Deposits
-Total Credit
-Credit-Deposit Ratio (CDR)
-Deposit per Branch
-Largest Loan Segment
+* Data validation and cleaning
+* Missing value treatment
+* Data type correction
+## Feature engineering
+* Credit-Deposit Ratio calculation
+* Deposit per Branch calculation
+* Created Features
+* Total Deposits
+* Total Credit
+* Credit-Deposit Ratio (CDR)
+* Deposit per Branch
+* Largest Loan Segment
 ## 📊 Power BI Dashboard
-Dashboard Features
-KPI Cards
-State-wise Analysis
-Regional Analysis
-Trend Analysis
-Maps
-Interactive Filters
-Drill-down Functionality
-Dashboard Screenshot
-Dashboard
+-<img width="1160" height="660" alt="Screenshot 2026-11-30 191428" src="https://github.com/user-attachments/assets/ed6f7908-f867-4839-925e-93258c279c77" />
 
 ## 📈 Key Insights
 ### Descriptive Analysis
