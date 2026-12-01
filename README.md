@@ -132,13 +132,13 @@ Based on the findings, strategic recommendations were proposed to improve bankin
 * Data-driven recommendations for balanced banking growth.
 * Enhanced decision-making through interactive Power BI dashboards.
 ## 📌 Conclusion
-** The Indian Banking Performance and Financial Analytics Project successfully analyzed over two decades of banking data from 2004–2025 and transformed it into actionable business intelligence using Python and Power BI.
+* The Indian Banking Performance and Financial Analytics Project successfully analyzed over two decades of banking data from 2004–2025 and transformed it into actionable business intelligence using Python and Power BI.
 
-** The analysis revealed that Maharashtra and the Western Region continue to dominate India's banking sector through higher deposits, credit growth, and business activity. Industrial lending emerged as the largest loan segment, while personal loans demonstrated strong expansion across the country. The study also highlighted significant regional disparities, particularly in the North-Eastern Region, where banking penetration and credit utilization remain comparatively low.
+* The analysis revealed that Maharashtra and the Western Region continue to dominate India's banking sector through higher deposits, credit growth, and business activity. Industrial lending emerged as the largest loan segment, while personal loans demonstrated strong expansion across the country. The study also highlighted significant regional disparities, particularly in the North-Eastern Region, where banking penetration and credit utilization remain comparatively low.
 
-** Predictive analysis indicates continued growth in deposits, credit, and banking infrastructure through 2028. Prescriptive recommendations focus on improving financial inclusion, strengthening agricultural lending, expanding banking access in underserved areas, and promoting balanced regional development.
+* Predictive analysis indicates continued growth in deposits, credit, and banking infrastructure through 2028. Prescriptive recommendations focus on improving financial inclusion, strengthening agricultural lending, expanding banking access in underserved areas, and promoting balanced regional development.
 
-** Overall, this project demonstrates how analytics, visualization, and business intelligence tools can support data-driven decisions, improve banking efficiency, and contribute to sustainable financial growth across India.
+* Overall, this project demonstrates how analytics, visualization, and business intelligence tools can support data-driven decisions, improve banking efficiency, and contribute to sustainable financial growth across India.
 
 
 
